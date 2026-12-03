@@ -13,6 +13,9 @@ Get-ChildItem (Join-Path $Here "skills") -Directory | ForEach-Object {
 }
 Copy-Item (Join-Path $Here "perfume-library"), (Join-Path $Here "sound-library") $LIB -Recurse -Force
 Copy-Item (Join-Path $Here "m3yar-logo.png") $LIB -Force
+# our own perfume skill is always refreshed so updates arrive
+$ps = Join-Path $SK "perfume-library"; if (Test-Path $ps) { Remove-Item $ps -Recurse -Force }
+Copy-Item (Join-Path $Here "skills\07-perfume\perfume-library") $ps -Recurse
 $FD = Join-Path $env:LOCALAPPDATA "Microsoft\Windows\Fonts"
 New-Item -ItemType Directory -Force -Path $FD | Out-Null
 Get-ChildItem (Join-Path $Here "fonts") -Filter *.ttf | ForEach-Object {

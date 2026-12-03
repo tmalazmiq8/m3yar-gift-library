@@ -8,7 +8,7 @@ When a user sends you this repository's link (with or without words like «رك�
 
 1. Clone it to a temp folder: `git clone --depth 1 <this-repo-url> ~/m3yar-gift-library-src`
    (Windows: `git clone --depth 1 <url> $env:USERPROFILE\m3yar-gift-library-src`)
-2. Run the installer from inside the clone:
+2. Run the installer from inside the clone (re-running it later is safe and pulls in library updates):
    - Mac / Linux: `bash install.sh`
    - Windows: `powershell -ExecutionPolicy Bypass -File install.ps1`
 3. The installer is safe: it copies every folder in `skills/<category>/<skill>/` to `~/.claude/skills/<skill>/` and **skips any skill that already exists** (never deletes or overwrites). It also copies `perfume-library/` + `sound-library/` to `~/m3yar-library/` and installs the fonts.
@@ -24,7 +24,7 @@ After install, the skill **perfume-library** answers any accord/formula/CAS ques
 
 | المجلد | شنو فيه |
 |---|---|
-| `perfume-library/` | 18 ملف PDF: مكتبة أكوردات 242 صفحة، 360 تركيبة بالمكونات و CAS، أسماء الأكوردات عربي/إنجليزي، أكوردات كلاسيكية وغريبة (الخوف، الدم، الورق…)، تركيبات Perfumer's Apprentice / Fraterworks / Olfactorian، مدارس قراس والجيفودان، طريقة التصنيع، الكتب الـ11 الموصى بها، و7 قراءات مترجمة لكبار العطارين |
+| `perfume-library/` | 22 ملف PDF: مكتبة أكوردات 242 صفحة، 360 تركيبة بالمكونات و CAS، أسماء الأكوردات عربي/إنجليزي، أكوردات كلاسيكية وغريبة (الخوف، الدم، الورق…)، تركيبات Perfumer's Apprentice / Fraterworks / Olfactorian، مدارس قراس والجيفودان، طريقة التصنيع، الكتب الموصى بها، 7 قراءات مترجمة لكبار العطارين، **موسوعة 158 مادة عطرية**، **حرفة العطّار ونصايح الكبار**، **40 كتاب ينصح فيها العطارين**، **العطور اللي غيّرت التاريخ** + **9 كتب كلاسيكية بالنص الكامل** (ملكية عامة) |
 | `skills/01-montage` | 27 مهارة مونتاج وموشن وفيديو (video-ad-editor, hyperframes, remotion, motion-design…) |
 | `skills/02-token-saving` | توفير التوكن (usage-limit-reducer, prompt-optimizer) |
 | `skills/03-marketing` | 67 مهارة تسويق: انستقرام، إعلانات، SEO، كتابة محتوى |

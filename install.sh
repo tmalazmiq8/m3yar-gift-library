@@ -10,6 +10,8 @@ for d in "$HERE"/skills/*/*/; do
   if [ -e "$SK/$n" ]; then skipped=$((skipped+1)); else cp -R "$d" "$SK/$n"; added=$((added+1)); fi
 done
 cp -R "$HERE/perfume-library" "$HERE/sound-library" "$LIB/"
+# our own perfume skill is always refreshed so updates arrive
+rm -rf "$SK/perfume-library"; cp -R "$HERE/skills/07-perfume/perfume-library" "$SK/perfume-library"
 cp "$HERE/m3yar-logo.png" "$LIB/"
 if [ "$(uname)" = "Darwin" ]; then FD="$HOME/Library/Fonts"; else FD="$HOME/.local/share/fonts"; fi
 mkdir -p "$FD"; cp "$HERE"/fonts/*.ttf "$FD/" 2>/dev/null || true
